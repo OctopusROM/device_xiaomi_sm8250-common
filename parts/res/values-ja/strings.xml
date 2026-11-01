@@ -15,6 +15,9 @@
     <string name="dc_dimming_title">DC調光</string>
     <string name="dc_dimming_summary">低輝度時のちらつきを抑えます。色が変化する場合があります</string>
     <string name="dc_dimming_unavailable">現在のカーネルではサポートされていません</string>
+    <string name="dc_dimming_auto_title">DC調光を自動化</string>
+    <string name="dc_dimming_auto_summary">画面が暗いときにDC調光を自動的に有効にする</string>
+    <string name="dc_dimming_auto_manual_summary">DC調光を手動で操作するには、自動設定をオフにしてください</string>
     <string name="screen_off_udfps_title">画面消灯時の指紋認証</string>
     <string name="screen_off_udfps_summary">画面消灯時に指紋でロックを解除します</string>
 </resources>

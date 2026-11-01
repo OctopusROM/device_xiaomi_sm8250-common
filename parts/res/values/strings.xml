@@ -18,6 +18,9 @@
     <string name="dc_dimming_title">DC dimming</string>
     <string name="dc_dimming_summary">Reduces flicker at low brightness; colors may change</string>
     <string name="dc_dimming_unavailable">Not supported by the current kernel</string>
+    <string name="dc_dimming_auto_title">Automatic DC dimming</string>
+    <string name="dc_dimming_auto_summary">Automatically enable DC dimming at low brightness</string>
+    <string name="dc_dimming_auto_manual_summary">Turn off automatic DC dimming to control it manually</string>
 
     <string name="screen_off_udfps_title">Screen-off fingerprint</string>
     <string name="screen_off_udfps_summary">Unlock with your fingerprint while the screen is off</string>

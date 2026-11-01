@@ -15,6 +15,9 @@
     <string name="dc_dimming_title">Atténuation CC</string>
     <string name="dc_dimming_summary">Réduit le scintillement à faible luminosité ; les couleurs peuvent changer</string>
     <string name="dc_dimming_unavailable">Non pris en charge par le noyau actuel</string>
+    <string name="dc_dimming_auto_title">Atténuation CC automatique</string>
+    <string name="dc_dimming_auto_summary">Activer automatiquement l’atténuation CC à faible luminosité</string>
+    <string name="dc_dimming_auto_manual_summary">Désactiver l’atténuation CC automatique pour la contrôler manuellement</string>
     <string name="screen_off_udfps_title">Empreinte digitale écran éteint</string>
     <string name="screen_off_udfps_summary">Déverrouiller avec l\'empreinte digitale lorsque l\'écran est éteint</string>
 </resources>

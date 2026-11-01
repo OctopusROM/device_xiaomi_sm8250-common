@@ -28,6 +28,7 @@
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW" />
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_BRIGHTNESS" />
 
     <application
         android:icon="@mipmap/ic_launcher"
@@ -53,6 +54,10 @@
             android:name=".thermal.ThermalService"
             android:exported="true"
             android:permission="ThermalService" />
+
+        <service
+            android:name=".display.DcDimmingService"
+            android:exported="false" />
 
         <service
             android:name=".display.DcDimmingTileService"

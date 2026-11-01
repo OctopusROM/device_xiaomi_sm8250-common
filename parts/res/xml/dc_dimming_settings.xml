@@ -4,5 +4,12 @@
         android:defaultValue="false"
         android:key="dc_dimming_enable"
         android:summary="@string/dc_dimming_summary"
+        android:singleLineTitle="false"
         android:title="@string/dc_dimming_title" />
+    <SwitchPreferenceCompat
+        android:defaultValue="false"
+        android:key="dc_dimming_auto"
+        android:singleLineTitle="false"
+        android:summary="@string/dc_dimming_auto_summary"
+        android:title="@string/dc_dimming_auto_title" />
 </PreferenceScreen>

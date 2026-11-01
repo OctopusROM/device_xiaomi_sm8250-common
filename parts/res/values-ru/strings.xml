@@ -15,6 +15,9 @@
     <string name="dc_dimming_title">DC-димминг</string>
     <string name="dc_dimming_summary">Уменьшает мерцание при низкой яркости; цвета могут измениться</string>
     <string name="dc_dimming_unavailable">Не поддерживается текущим ядром</string>
+    <string name="dc_dimming_auto_title">Автоматический DC-димминг</string>
+    <string name="dc_dimming_auto_summary">Автоматически включать DC-димминг при низкой яркости</string>
+    <string name="dc_dimming_auto_manual_summary">Отключите автоматический DC-димминг, чтобы управлять им вручную</string>
     <string name="screen_off_udfps_title">Отпечаток пальца при выключенном экране</string>
     <string name="screen_off_udfps_summary">Разблокировать с помощью отпечатка пальца при выключенном экране</string>
 </resources>

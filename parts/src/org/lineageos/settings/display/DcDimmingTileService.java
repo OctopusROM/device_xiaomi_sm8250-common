@@ -9,8 +9,6 @@ package org.lineageos.settings.display;
 import android.service.quicksettings.Tile;
 import android.service.quicksettings.TileService;
 
-import androidx.preference.PreferenceManager;
-
 public class DcDimmingTileService extends TileService {
     @Override
     public void onStartListening() {
@@ -23,10 +21,7 @@ public class DcDimmingTileService extends TileService {
         super.onClick();
         if (DcDimmingUtils.isAvailable()) {
             boolean enabled = !DcDimmingUtils.isEnabled();
-            if (DcDimmingUtils.setEnabled(enabled)) {
-                PreferenceManager.getDefaultSharedPreferences(this).edit()
-                        .putBoolean(DcDimmingUtils.KEY, enabled).apply();
-            }
+            DcDimmingUtils.setManualEnabled(this, enabled);
         }
         updateTile();
     }

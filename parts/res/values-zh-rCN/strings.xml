@@ -15,6 +15,9 @@
     <string name="dc_dimming_title">DC 调光</string>
     <string name="dc_dimming_summary">降低低亮度下的屏幕闪烁；颜色可能发生变化</string>
     <string name="dc_dimming_unavailable">当前内核不支持此功能</string>
+    <string name="dc_dimming_auto_title">低亮度自动开启 DC 调光</string>
+    <string name="dc_dimming_auto_summary">在低亮度时自动开启 DC 调光</string>
+    <string name="dc_dimming_auto_manual_summary">关闭 DC 调光自动功能以手动控制</string>
     <string name="screen_off_udfps_title">息屏指纹</string>
     <string name="screen_off_udfps_summary">屏幕关闭时使用指纹解锁</string>
 </resources>
