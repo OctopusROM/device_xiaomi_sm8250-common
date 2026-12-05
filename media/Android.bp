@@ -12,7 +12,10 @@ prebuilt_etc {
 
 prebuilt_etc {
     name: "media_codecs_performance_c2.xml",
-    src: "media_codecs_performance_c2.xml",
+    src: select(soong_config_variable("xiaomi_kona", "codec2_performance"), {
+        any @ config: config,
+        default: "media_codecs_performance_c2.xml",
+    }),
     vendor: true,
 }
 
